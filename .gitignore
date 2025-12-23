@@ -1,0 +1,4 @@
+*.o
+*.lst
+*.tmp
+.DS_Store
